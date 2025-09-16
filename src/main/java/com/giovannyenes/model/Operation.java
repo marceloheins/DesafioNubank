@@ -1,6 +1,13 @@
 package com.giovannyenes.model;
 
+import java.math.BigDecimal;
 
+public record Operation (
+     OperationType operation,
+     BigDecimal uniCost,
+     int quantity){}
+
+/* 
 public class Operation {
     private OperationType operation;
     private double uniCost;
@@ -47,3 +54,4 @@ public class Operation {
                 + quantity;
     }
 }
+    */

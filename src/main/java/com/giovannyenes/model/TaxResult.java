@@ -1,6 +1,14 @@
 package com.giovannyenes.model;
 
-public class Tax {
+import java.math.BigDecimal;
+
+public record TaxResult (
+     BigDecimal tax){
+
+     }
+ 
+
+/*public class Tax {
     private double tax;
 
     public Tax(double tax) {
@@ -20,4 +28,4 @@ public class Tax {
         return "tax: "
                 + tax;
     }
-}
+}*/
